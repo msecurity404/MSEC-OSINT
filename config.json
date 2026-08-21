@@ -1,1 +1,11 @@
-
+{
+  "hibp_api_key": "",
+  "shodan_api_key": "",
+  "virustotal_api_key": "",
+  "dns_servers": [
+    "1.1.1.1",
+    "8.8.8.8"
+  ],
+  "request_timeout": 8,
+  "user_agent": "MSEC-OSINT/1.0 (+authorized-recon)"
+}
